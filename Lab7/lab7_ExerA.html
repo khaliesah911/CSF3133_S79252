@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+    <link rel="stylesheet" href="lab7_ExerA.css">
+    <script src="lab7_ExerA.js" defer></script>
+    </head>
+<body>
+<!-- Error contains in original code:
+ Error 1 (Line  8): Position static should be relative. 
+ Error 2 (Line 12): rgb() should be rgba() for transparency.
+ Error 3 (Line 39): wrong class name "slides", should be "slide".
+ Error 4 (Line 45): wrong array index, should be use slideIndex -1.
+ Error 5 (Line 46): setTimeout should not call showSlides immediately.
+ Error 6 (Line 51): Wrong ID "Join", should be "join".
+ Error 7 (Line 54): progress width needs percentage unit.
+ Error 8 (Line 58): missing dots (.) in querySelector and should be querySelector (".collapsible").
+ Error 9 (Line 61): assignment operator "=" is used insted of comparison.
+ Error 10 : FAQ should use querySelectorAll to control each answer.
+-->
+<!-- Side Navigation -->
+<nav class="side-nav">
+	<a href="#home">Home</a>
+	<a href="#slideshow">Activities</a>
+	<a href="#progress">Registration</a>
+	<a href="#faq">FAQ</a>
+</nav>
+<main>
+
+    <!-- Banner section -->
+    <header class="banner" id="home">
+        <img src="banner.jpg" alt="Students cleaning the beach">
+        <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+    </header>
+
+    <!-- Automatic Slideshow -->
+    <section class="section" id="slideshow">
+    <h2>Our Volunteer Activities</h2>
+
+    <div class="slideshow">
+    <div class="slide"><img src="photo1.jpg" alt="Beach clean-up"></div>
+    <div class="slide"><img src="photo2.jpg" alt="Tree planting"></div>
+    <div class="slide"><img src="photo3.jpg" alt="Recycling booth"></div>
+    </div>
+    </section>
+
+    <!-- Registration Progress Bar -->
+    <section class="section" id="progress">
+    <h2>Volunteer Registration Progress</h2>
+
+    <div class="progress-container">
+        <div class="progress-bar" id="bar"></div>
+    </div>
+
+    <p id="percentage">0%</p>
+    <p id="full-message"></p>
+
+    <button id="join" type="button">Join as Volunteer</button>
+    <button id="reset" type="button">Reset</button>
+    </section>
+
+
+    <!-- FAQ Section -->
+    <section class="section" id="faq">
+    <h2>Frequently Asked Questions</h2>
+
+    <button class="collapsible">Who can join?</button>
+            <div class="content">
+                <p>All UMT students are welcome.</p>
+            </div>
+
+            <button class="collapsible" type="button">What should I bring?</button>
+
+            <div class="content">
+		<p>Please bring a reusable water bottle and comfortable clothes.</p>
+            </div>
+
+            <button class="collapsible" type="button">Do I need experience?</button>
+
+            <div class="content">
+		<p>No experience is required. Everyone is welcome.</p>
+            </div>
+        </section>
+   </main>
+   </body>
+</html>
