@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club</title>
+    <link rel="stylesheet" href="lab7_ExerB.css">
+    <script src="lab7_ExerB.js" defer></script>
+</head>
+<body>
+    <!-- Fixed side navigation links to the three main sections -->
+    <nav class="side-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <main>
+        <!-- Full-width banner with semi-transparent text overlay -->
+        <header class="banner">
+            <img src="fitness-banner.jpg" alt="Students exercising together">
+            <div class="banner-overlay">
+                <h1>KampusFit Club</h1>
+                <p>Move Together, Stay Stronger</p>
+            </div>
+        </header>
+
+        <!-- About section -->
+        <section class="section" id="about">
+            <h2>About KampusFit</h2>
+            <p>
+                KampusFit Club encourages UMT students to maintain an active and
+                healthy lifestyle through fun fitness activities. Members can
+                participate in group workouts, jogging sessions and fitness challenges.
+            </p>
+        </section>
+
+        <!-- Coach profile card -->
+        <section class="section coach-section" id="coach">
+            <h2>Meet Our Coach</h2>
+            <article class="profile-card">
+                <img src="coach.jpg" alt="KampusFit club coach">
+                <h3>Na Jaemin</h3>
+                <p class="coach-title">Fitness Coach</p>
+                <p>
+                    Mr.Jaemin guides club members during training sessions and helps
+                    beginners build confidence through safe and enjoyable exercise.
+                </p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+                </div>
+                <a class="contact-button" href="mailto:kampusfit@example.com">Contact</a>
+            </article>
+        </section>
+
+        <!-- Sign-up form placed over a background image -->
+        <section class="section join-section" id="join">
+            <div class="form-wrapper">
+                <h2>Join KampusFit Club</h2>
+
+                <!-- Progress bar updates when any of the four fields is completed -->
+                <div class="progress-label">
+                    <span>Form completion</span>
+                    <span id="progress-text">0%</span>
+                </div>
+                <div class="progress-container" role="progressbar"
+                     aria-label="Form completion" aria-valuemin="0"
+                     aria-valuemax="100" aria-valuenow="0">
+                    <div class="progress-bar" id="form-progress"></div>
+                </div>
+                <p id="ready-message" aria-live="polite"></p>
+
+                <form id="membership-form">
+                    <label for="name">Full name</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="phone">Phone number</label>
+                    <input type="tel" id="phone" name="phone" required>
+
+                    <label for="activity">Preferred activity</label>
+                    <select id="activity" name="activity" required>
+                        <option value="">-- Select an activity --</option>
+                        <option value="Group workout">Group workout</option>
+                        <option value="Jogging">Jogging</option>
+                        <option value="Yoga">Yoga</option>
+                        <option value="Fitness challenge">Fitness challenge</option>
+                    </select>
+
+                    <button type="submit">Submit Registration</button>
+                </form>
+                <p id="form-message" aria-live="polite"></p>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
