@@ -1,0 +1,99 @@
+/* Theme variables customise Bootstrap's default colours and typography. */
+:root {
+  --bs-primary: #6d28d9;
+  --bs-primary-rgb: 109, 40, 217;
+  --bs-body-font-family: 'Nunito', sans-serif;
+  --bs-body-color: #25213a;
+  --tech-purple: #6d28d9;
+  --tech-dark: #24134f;
+  --tech-light: #f5f2ff;
+}
+
+/* Main page typography and spacing. */
+body { font-family: 'Nunito', sans-serif; line-height: 1.6; }
+h1, h2, h3, .navbar-brand { font-family: 'Roboto Slab', serif; }
+.tech-nav { background: var(--tech-purple); }
+.navbar-brand { font-size: 1.4rem; text-align: center; }
+.navbar .nav-link.active, .navbar .nav-link:hover { color: #ffd34e; }
+
+/* Hero header uses a cover-style gradient background. */
+.tech-hero {
+  color: white;
+  padding: 4.5rem 0;
+  background-image: linear-gradient(115deg, rgba(36,19,79,.96), rgba(109,40,217,.86));
+  background-size: cover;
+}
+.tech-hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); }
+.hero-device {
+  min-height: 210px;
+  max-width: 360px;
+  margin: auto;
+  padding: 28px;
+  background: #1b1640;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,.25);
+}
+.device-screen {
+  width: 70%;
+  height: 120px;
+  margin: auto;
+  border: 10px solid #7c3aed;
+  border-radius: 7px;
+  background: #b9a4ff;
+}
+.device-base {
+  width: 90%;
+  height: 9px;
+  margin: 9px auto 0;
+  border-radius: 10px;
+  background: #f5f2ff;
+}
+
+/* Product cards and their decorative picture areas. */
+.section-space { padding-top: 3.5rem; padding-bottom: 3.5rem; }
+.section-heading { color: var(--tech-dark); margin-bottom: .5rem; }
+.section-heading::after {
+  content: "";
+  display: block;
+  width: 55px;
+  height: 3px;
+  margin-top: .5rem;
+  background: #fbbf24;
+}
+.product-card {
+  border: 0;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(36,19,79,.10);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(36,19,79,.18);
+}
+.product-picture { height: 150px; }
+.mouse-picture { background: linear-gradient(135deg, #c4a5ff, #7c3aed); }
+.hub-picture { background: linear-gradient(135deg, #fbbf24, #8b5cf6); }
+.stand-picture { background: linear-gradient(135deg, #a5b4fc, #312e81); }
+.product-price { color: var(--tech-purple); font-weight: 700; }
+
+/* Branded buttons and contact area. */
+.btn-primary {
+  --bs-btn-bg: #fbbf24;
+  --bs-btn-border-color: #fbbf24;
+  --bs-btn-color: #24134f;
+  --bs-btn-hover-bg: #eab308;
+  --bs-btn-hover-border-color: #eab308;
+  --bs-btn-hover-color: #24134f;
+  font-weight: 700;
+}
+.btn-cart { background: #fbbf24; color: #24134f; border: 0; font-weight: 700; }
+.btn-cart:hover { background: #eab308; color: #24134f; }
+.contact-section { background: var(--tech-light); }
+.contact-form { max-width: 760px; }
+.tech-footer { background: var(--tech-dark); color: white; padding: 1.5rem 0; }
+
+/* Keep layout comfortable on narrow screens. */
+@media (max-width: 575.98px) {
+  .tech-hero { padding: 3rem 0; }
+  .section-space { padding-top: 2.5rem; padding-bottom: 2.5rem; }
+}
