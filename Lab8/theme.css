@@ -1,99 +1,72 @@
-/* Theme variables customise Bootstrap's default colours and typography. */
+/* Pantai Permai Resort brand colours and Bootstrap theme overrides */
 :root {
-  --bs-primary: #6d28d9;
-  --bs-primary-rgb: 109, 40, 217;
-  --bs-body-font-family: 'Nunito', sans-serif;
-  --bs-body-color: #25213a;
-  --tech-purple: #6d28d9;
-  --tech-dark: #24134f;
-  --tech-light: #f5f2ff;
+  --bs-primary: #0E7490;
+  --bs-primary-rgb: 14, 116, 144;
+  --bs-body-color: #22333B;
+  --bs-body-font-family: 'Poppins', sans-serif;
+  --brand: #0E7490;
+  --brand-dark: #0B3C49;
+  --brand-sand: #FDF6E7;
+  --brand-accent: #F2B544;
 }
 
-/* Main page typography and spacing. */
-body { font-family: 'Nunito', sans-serif; line-height: 1.6; }
-h1, h2, h3, .navbar-brand { font-family: 'Roboto Slab', serif; }
-.tech-nav { background: var(--tech-purple); }
-.navbar-brand { font-size: 1.4rem; text-align: center; }
-.navbar .nav-link.active, .navbar .nav-link:hover { color: #ffd34e; }
-
-/* Hero header uses a cover-style gradient background. */
-.tech-hero {
-  color: white;
-  padding: 4.5rem 0;
-  background-image: linear-gradient(115deg, rgba(36,19,79,.96), rgba(109,40,217,.86));
+body { color: var(--bs-body-color); line-height: 1.6; }
+h1, h2, h3, h4, .navbar-brand { font-family: 'Playfair Display', serif; }
+.brand-nav { background: var(--brand-dark); }
+.brand-logo { color: var(--brand-accent); margin-right: .35rem; }
+.navbar .nav-link.active, .navbar .nav-link:hover { color: var(--brand-accent); }
+.btn-brand {
+  background: var(--brand-accent);
+  border: 1px solid var(--brand-accent);
+  color: #22333B;
+  font-weight: 600;
+}
+.btn-brand:hover { background: #e2a32f; border-color: #e2a32f; color: #17252b; }
+.btn-outline-brand { color: var(--brand); border-color: var(--brand); }
+.btn-outline-brand:hover { color: white; background: var(--brand); }
+.hero-slide {
+  min-height: 470px;
   background-size: cover;
+  background-position: center;
+  display: grid;
+  place-items: center;
+  color: white;
+  text-shadow: 0 2px 8px rgba(0,0,0,.65);
+  padding: 3rem 1rem 4rem;
 }
-.tech-hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); }
-.hero-device {
-  min-height: 210px;
-  max-width: 360px;
-  margin: auto;
-  padding: 28px;
-  background: #1b1640;
-  border-radius: 12px;
-  box-shadow: 0 8px 20px rgba(0,0,0,.25);
+.hero-one { background-image: linear-gradient(120deg, rgba(5,91,111,.86), rgba(8,48,65,.82)), linear-gradient(45deg, #0e7490, #0b3c49); }
+.hero-two { background-image: linear-gradient(120deg, rgba(5,91,111,.78), rgba(8,48,65,.82)), linear-gradient(45deg, #56b4c5, #0b3c49); }
+.hero-three { background-image: linear-gradient(120deg, rgba(5,91,111,.78), rgba(8,48,65,.82)), linear-gradient(45deg, #2c8994, #123b55); }
+.hero-content { max-width: 850px; }
+.hero-content h1, .hero-content h2 { font-weight: 700; }
+.section-padding { padding: 4rem 0; }
+.section-title { color: var(--brand-dark); display: inline-block; margin-bottom: 1rem; position: relative; }
+.section-title::after { content: ""; display: block; width: 52px; height: 3px; background: var(--brand-accent); margin: .55rem auto 0; }
+#about .section-title::after { margin-left: 0; }
+.about-art {
+  min-height: 270px;
+  border-radius: 1rem;
+  background:
+    radial-gradient(circle at 78% 25%, #f2b544 0 8%, transparent 8.5%),
+    linear-gradient(145deg, transparent 48%, #0b596c 49% 65%, transparent 66%),
+    linear-gradient(35deg, #bce4e5 0 45%, #66b8c5 46% 100%);
 }
-.device-screen {
-  width: 70%;
-  height: 120px;
-  margin: auto;
-  border: 10px solid #7c3aed;
-  border-radius: 7px;
-  background: #b9a4ff;
-}
-.device-base {
-  width: 90%;
-  height: 9px;
-  margin: 9px auto 0;
-  border-radius: 10px;
-  background: #f5f2ff;
-}
-
-/* Product cards and their decorative picture areas. */
-.section-space { padding-top: 3.5rem; padding-bottom: 3.5rem; }
-.section-heading { color: var(--tech-dark); margin-bottom: .5rem; }
-.section-heading::after {
-  content: "";
-  display: block;
-  width: 55px;
-  height: 3px;
-  margin-top: .5rem;
-  background: #fbbf24;
-}
-.product-card {
-  border: 0;
-  overflow: hidden;
-  box-shadow: 0 4px 14px rgba(36,19,79,.10);
-  transition: transform .2s ease, box-shadow .2s ease;
-}
-.product-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 20px rgba(36,19,79,.18);
-}
-.product-picture { height: 150px; }
-.mouse-picture { background: linear-gradient(135deg, #c4a5ff, #7c3aed); }
-.hub-picture { background: linear-gradient(135deg, #fbbf24, #8b5cf6); }
-.stand-picture { background: linear-gradient(135deg, #a5b4fc, #312e81); }
-.product-price { color: var(--tech-purple); font-weight: 700; }
-
-/* Branded buttons and contact area. */
-.btn-primary {
-  --bs-btn-bg: #fbbf24;
-  --bs-btn-border-color: #fbbf24;
-  --bs-btn-color: #24134f;
-  --bs-btn-hover-bg: #eab308;
-  --bs-btn-hover-border-color: #eab308;
-  --bs-btn-hover-color: #24134f;
-  font-weight: 700;
-}
-.btn-cart { background: #fbbf24; color: #24134f; border: 0; font-weight: 700; }
-.btn-cart:hover { background: #eab308; color: #24134f; }
-.contact-section { background: var(--tech-light); }
-.contact-form { max-width: 760px; }
-.tech-footer { background: var(--tech-dark); color: white; padding: 1.5rem 0; }
-
-/* Keep layout comfortable on narrow screens. */
+.sand-section { background: var(--brand-sand); }
+.room-card { border: 0; box-shadow: 0 4px 15px rgba(11,60,73,.10); overflow: hidden; }
+.room-card:hover { transform: translateY(-4px); transition: transform .2s ease; }
+.featured-room { outline: 2px solid var(--brand); }
+.room-picture { height: 155px; }
+.room-garden { background: linear-gradient(135deg, #8bd0d0, #16859b); }
+.room-sea { background: linear-gradient(135deg, #f2b544, #4b9c91); }
+.room-family { background: linear-gradient(135deg, #9bd2d5, #24596b); }
+.card-footer { background: white; border-top: 0; }
+.form-wrap { max-width: 780px; margin: auto; }
+.site-footer { background: var(--brand-dark); color: white; padding: 2.5rem 0 1.5rem; }
+.site-footer a { color: #f8d98e; text-decoration: none; }
+.site-footer a:hover { text-decoration: underline; }
+.site-footer hr { border-color: rgba(255,255,255,.3); }
 @media (max-width: 575.98px) {
-  .tech-hero { padding: 3rem 0; }
-  .section-space { padding-top: 2.5rem; padding-bottom: 2.5rem; }
+  .hero-slide { min-height: 390px; }
+  .hero-content h1, .hero-content h2 { font-size: 2.2rem; }
+  .section-padding { padding: 3rem 0; }
 }
